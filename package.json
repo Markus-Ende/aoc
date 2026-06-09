@@ -40,6 +40,15 @@
   "dependencies": {
     "tslib": "^2.3.0"
   },
+  "overrides": {
+    "axios": "^1.16.0",
+    "tmp": "^0.2.6",
+    "follow-redirects": "^1.16.0",
+    "picomatch": "^2.3.2",
+    "flatted": "^3.4.2",
+    "@babel/plugin-transform-modules-systemjs": "^7.29.4",
+    "minimatch": "^9.0.7"
+  },
   "volta": {
     "node": "22.11.0"
   }
